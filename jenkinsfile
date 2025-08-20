@@ -3,7 +3,7 @@ pipeline{
     stages{
         stage("Hello World!"){
             steps{
-                echo 'hello deepak kumar'
+                echo "hello deepak kumar"
             }
         }
     }
